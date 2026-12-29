@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة pymongocrypt للغة APL
 
 مكتبة pymongocrypt للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pymongocrypt`.
